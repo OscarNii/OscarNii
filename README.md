@@ -1,47 +1,27 @@
-![MasterHead](https://ben-solutions.com/wp-content/uploads/2017/08/hire-android-developers.jpg)
-<h1 align="center">Hey 👋, the Name Is SkillionsCodes</h1>
-<h3 align="center">Use your Brain!!</h3>
-<img align="right" width="180" src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/06f21a161921919.63cd7887d0a70.gif"/>
+# Hi, I'm Emmanuel Oscar Sowah Jnr
 
+**Cloud / Infrastructure Engineer | Microsoft Azure | Networking, Hybrid Infrastructure & Microsoft 365**
+Amsterdam, Netherlands
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=oscarnii&label=Profile%20views&color=0e75b6&style=flat" alt="oscarnii" /> </p>
+I work with Azure and hybrid infrastructure, building on experience in IT infrastructure and networking since 2016.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=oscarnii" alt="oscarnii" /></a> </p>
+## Experience
+- Cloud / Infrastructure Engineer at Global Solution in Amsterdam since March 2024, working with Azure VNets, Network Security Groups, virtual machines, Azure Storage, Microsoft Entra ID and Azure Monitor
+- 8+ years across IT infrastructure, networking and hybrid environments, including Microsoft 365, Windows Server and Active Directory
+- Networking background with Cisco, FortiGate and UniFi, including VLANs, subnets and firewalls
+- Experience supporting on-premises and virtualised systems, resolving incidents and tickets under SLAs, and working across cloud and on-premises environments
 
-<p align="left"> <a href="(https://twitter.com/MhanuelCodes)" target="blank"><img src="https://img.shields.io/twitter/follow/@MhanuelCodes?logo=twitter&style=for-the-badge" alt="@MhanuelCodes" /></a> </p>
+## What I work with
+- Azure Virtual Networks and Network Security Groups
+- Azure Virtual Machines and Azure Storage
+- Microsoft Entra ID and Azure Monitor
+- Microsoft 365, Windows and Active Directory
+- Hybrid and on-premises infrastructure
 
-- 🔭 I’m currently working on [Food Idols](https://github.com/OscarNii/foodidols)
+## Currently
+- Studying for Microsoft Certified: Azure Network Engineer Associate (AZ-700)
+- Learning Azure infrastructure as code with Bicep and PowerShell
 
-- 🌱 I’m currently learning **Dart Language, ReactNative and BootStrap*
-
-- 👯 I’m looking to collaborate on **Flutter, KotLin, BootStrap, Tailwind and Flutter again😎**
-
-- 🤝 I’m looking for help with [Food Idols](https://github.com/OscarNii/foodidols)
-
-- 👨‍💻 All of my projects are available at [Under Maintenance 👨🏽‍💻](under maintenance 👨🏽‍💻)
-
-- 📝 I regularly write codes on [Flutter,KotLin and Dart Language](Flutter,KotLin and Dart Language)
-
-- 💬 Ask me about **Flutter, KotLin and ReactNative**
-
-- 📫 How to reach me **1oscarnii@gmail.com**
-
-- 📄 Know about my experiences [https://www.linkedin.com/in/emmanuel-oscar-sowah-jnr-/](https://www.linkedin.com/in/emmanuel-oscar-sowah-jnr-/)
-
-- ⚡ Fun fact **I think i am pretty scared about the sea!!😒**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@tensionn__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@tensionn__" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/emmanuel-oscar-sowah-jnr-/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/emmanuel-oscar-sowah-jnr-/" height="30" width="40" /></a>
-<a href="https://instagram.com/manuel oscar jnr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="manuel oscar jnr" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=oscarnii&show_icons=true&locale=en&layout=compact" alt="oscarnii" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=oscarnii&show_icons=true&locale=en" alt="oscarnii" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=oscarnii&" alt="oscarnii" /></p>
+## Connect
+- LinkedIn: https://www.linkedin.com/in/emmanuel-oscar-sowah-jnr-/
+- X: https://x.com/MhanuelCodes
